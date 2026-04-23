@@ -189,19 +189,6 @@ pip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1
 conda env update -n facet --file environment.yml
 ```
 
-Alternatively, using the Makefile:
-
-```bash
-make create_environment
-make requirements
-```
-
-### Verify Installation
-
-```bash
-make lint    # Run flake8 + isort + black checks
-make format  # Auto-format with black
-```
 
 ---
 
