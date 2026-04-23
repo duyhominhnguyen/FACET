@@ -14,7 +14,7 @@
     <a href="https://opensource.org/license/MIT">
         <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-green.svg">
     </a>
-    <a href="https://arxiv.org/abs/xxxx.xxxxx">
+    <a href="https://openreview.net/forum?id=cpwbXHvd2h">
         <img alt="arXiv" src="https://img.shields.io/badge/arXiv-Paper-red.svg">
     </a>
 </p>
@@ -22,7 +22,7 @@
 <p align="center">
     This repository contains the official PyTorch implementation of:<br>
     <b>FACET: A Fragment-Aware Conformer Ensemble Transformer (ICLR 2026)</b><br>
-    <a href="https://arxiv.org/abs/xxxx.xxxxx">[Paper]</a> <a href="#">[Poster]</a>
+    <a href="https://openreview.net/forum?id=cpwbXHvd2h">[Paper]</a> <a href="https://iclr.cc/virtual/2026/poster/10008467">[Poster]</a>
 </p>
 
 <p align="center">
